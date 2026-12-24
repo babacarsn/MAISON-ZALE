@@ -149,7 +149,17 @@ const products = [
 {n:"Nava Sol", c:"unisexe", p:"40 000", i:"Prouduits/Nava_sol .jpeg", d:"Parfum unisexe", b:"Floral"},
 {n:"Praise", c:"unisexe", p:"20 000", i:"Prouduits/Praise.jpeg", d:"Parfum unisexe", b:"Oriental"},
 {n:"Brooch", c:"femme", p:"25 000", i:"Prouduits/Brooch.jpeg", d:"Parfum femme", b:"Floral"},
-{n:"Molten Caramel", c:"femme", p:"15 000", i:"Prouduits/Molten_caramel.jpeg", d:"Parfum femme", b:"Gourmand"}
+{n:"Molten Caramel", c:"femme", p:"15 000", i:"Prouduits/Molten_caramel.jpeg", d:"Parfum femme", b:"Gourmand"},
+{n:"Momento liquid gold", c:"unisexe", p:"35 000", i:"Prouduits/Momento_liquid_gold.jpeg", d:"Parfum unisexe", b:"Oriental"},
+{n:"Rayhan vantage", c:"unisexe", p:"25 000", i:"Prouduits/Rayhan_vantage.jpeg", d:"Parfum unisexe", b:"Oriental"},
+{n:"Tobbaco rage 32", c:"unisexe", p:"60 000", i:"Prouduits/Tobbaco_rage_32.jpeg", d:"Parfum unisexe", b:"Oriental"},
+{n:"Wild colt assaf", c:"unisexe", p:"60 000", i:"Prouduits/Wild_colt_assaf.jpeg", d:"Parfum unisexe", b:"Oriental"},
+{n:"Pink sakura ibraq", c:"unisexe", p:"60 000", i:"Prouduits/Pink_sakura_ibraq.jpeg", d:"Parfum unisexe", b:"Oriental"},
+{n:"Mexican tobbaco", c:"unisexe", p:"60 000", i:"Prouduits/Mexican_tobbaco.jpeg", d:"Parfum unisexe", b:"Oriental"},
+{n:"Reef 33 blanc", c:"unisexe", p:"60 000", i:"Prouduits/Reef_33_blanc .jpeg", d:"Parfum unisexe", b:"Oriental"},
+{n:"Attacks bleu", c:"unisexe", p:"60 000", i:"Prouduits/Attacks_bleu.jpeg", d:"Parfum unisexe", b:"Oriental"}, 
+{n:"Attacks assaf", c:"unisexe", p:"60 000", i:"Prouduits/Attacks_assaf.jpeg", d:"Parfum unisexe", b:"Oriental"} ,  
+{n:"Assaf ereor 404", c:"unisexe", p:"60 000", i:"Prouduits/Assaf_ereor_404.jpeg", d:"Parfum unisexe", b:"Oriental"}
 ];
 const phone = "221710474235";
 
@@ -160,6 +170,9 @@ const phone = "221710474235";
     dans GOOGLE_SHEETS_CSV_URL. Les colonnes recommandées sont:
     n,c,p,i,d,b
 */
+
+ 
+
 
 const GOOGLE_SHEETS_CSV_URL = "";
 const catLabel = {femme:"Pour Elle", homme:"Pour Lui", unisexe:"Unisexe"};
